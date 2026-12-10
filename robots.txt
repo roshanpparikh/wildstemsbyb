@@ -24,4 +24,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://wildstemsbyb.com/sitemap.xml
+Sitemap: https://roshanpparikh.github.io/wildstemsbyb/sitemap.xml

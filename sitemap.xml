@@ -1,23 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://wildstemsbyb.com/</loc>
+    <loc>https://roshanpparikh.github.io/wildstemsbyb/</loc>
     <lastmod>2026-12-10</lastmod>
-    <image:image><image:loc>https://wildstemsbyb.com/hero-01.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/hero-02.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/hero-03.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/hero-04.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-01.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-02.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-03.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-04.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-05.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-06.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-07.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-08.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-09.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-10.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-11.jpg</image:loc></image:image>
-    <image:image><image:loc>https://wildstemsbyb.com/gallery-12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/hero-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/hero-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/hero-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/hero-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://roshanpparikh.github.io/wildstemsbyb/gallery-10.jpg</image:loc></image:image>
   </url>
 </urlset>
