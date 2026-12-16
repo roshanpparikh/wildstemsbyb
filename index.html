@@ -60,6 +60,7 @@
     "url": "https://wildstemsbyb.com",
     "email": "Wildstemsbyb@gmail.com",
     "image": "https://wildstemsbyb.com/og-cover.jpg",
+    "logo": "https://wildstemsbyb.com/logo.jpg",
     "founder": {
       "@type": "Person",
       "name": "Brittani White"
@@ -112,6 +113,12 @@
       background-color: rgba(18, 17, 16, 0.96);
       border-bottom-color: rgba(196, 163, 110, 0.28);
       box-shadow: 0 14px 36px -18px rgba(0, 0, 0, 0.72);
+    }
+
+    /* Pure Black Brand Logo Frame with Subtle Antique Brass Hairline */
+    .brand-logo-slot {
+      background-color: #000000;
+      border: 1px solid rgba(196, 163, 110, 0.35);
     }
 
     /* Double-Hairline Antique Brass Arched Frame */
@@ -302,7 +309,7 @@
 
       <!-- Center Brand Lockup -->
       <a href="#" class="flex items-center gap-3.5 group">
-        <div class="brand-logo-slot w-11 h-11 sm:w-12 sm:h-12 bg-black rounded-[3px] overflow-hidden shrink-0 border border-brass/40 shadow-md flex items-center justify-center"></div>
+        <div class="brand-logo-slot w-11 h-11 sm:w-12 sm:h-12 rounded-[3px] overflow-hidden shrink-0 shadow-md flex items-center justify-center"></div>
         <div class="leading-none">
           <span class="font-serif text-xl sm:text-2xl tracking-[0.1em] text-parchment block group-hover:text-brass transition-colors">
             WILD STEMS <span class="italic font-normal text-brass">by</span> B
@@ -432,7 +439,7 @@
           </div>
 
           <!-- Square Black Brand Corner Plaque -->
-          <div class="brand-logo-slot hidden sm:flex absolute bottom-16 -left-6 w-24 h-24 bg-black rounded-[3px] border border-brass/50 shadow-2xl overflow-hidden items-center justify-center z-20"></div>
+          <div class="brand-logo-slot hidden sm:flex absolute bottom-16 -left-6 w-24 h-24 rounded-[3px] shadow-2xl overflow-hidden items-center justify-center z-20"></div>
         </div>
       </div>
     </div>
@@ -593,8 +600,8 @@
       <div class="lg:col-span-5 reveal">
         <div class="brass-frame-outer arch-frame max-w-md mx-auto shadow-2xl">
           <div class="brass-frame-inner arch-frame relative aspect-[4/5] w-full overflow-hidden bg-noir flex items-center justify-center">
-            <img id="founder-photo-img" src="./photo-brittani.jpg" alt="Brittani White, Founder of Wild Stems by B" loading="lazy" class="w-full h-full object-cover" />
-            <div id="founder-photo-placeholder" class="hidden absolute inset-0 w-full h-full flex flex-col items-center justify-center p-7 text-center bg-atelier">
+            <img id="founder-photo-img" src="./photo-brittani.jpg" alt="Brittani White, Founder of Wild Stems by B" loading="lazy" class="w-full h-full object-cover relative z-10" />
+            <div id="founder-photo-placeholder" class="hidden absolute inset-0 w-full h-full flex flex-col items-center justify-center p-7 text-center bg-atelier z-20">
               <svg class="w-16 h-20 text-brass/35 mx-auto mb-3.5" viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="1.2">
                 <circle cx="50" cy="36" r="16" />
                 <path d="M22 104 C24 76, 36 64, 50 64 C64 64, 76 76, 78 104" stroke-linecap="round" />
@@ -727,7 +734,7 @@
           </div>
           <h3 id="confirm-heading" class="font-serif text-3xl sm:text-4xl text-ink">Inquiry Ready</h3>
           <p id="confirm-body" class="text-sm text-ink/75 max-w-lg mx-auto leading-relaxed">
-            Thank you! Click below to send your completed inquiry directly to <span class="font-medium text-ink">Wildstemsbyb@gmail.com</span>. Brittani reviews every note personally and responds within 48 hours.
+            Thank you! Click below to send your completed inquiry directly to <span class="font-medium text-ink">Wildstemsbyb@gmail.com</span>. Brittani reviews every inquiry personally and responds within 48 hours.
           </p>
           <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
             <a id="mailto-confirm-link" href="mailto:Wildstemsbyb@gmail.com" class="px-6 py-3 rounded-full bg-noir text-parchment text-[11px] uppercase tracking-[0.2em] hover:bg-plum transition-colors">
@@ -751,7 +758,7 @@
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-brass/15">
         <div class="flex items-center gap-4">
-          <div class="brand-logo-slot w-16 h-16 bg-black rounded-[3px] border border-brass/40 overflow-hidden shrink-0 flex items-center justify-center"></div>
+          <div class="brand-logo-slot w-16 h-16 rounded-[3px] overflow-hidden shrink-0 flex items-center justify-center"></div>
           <div>
             <p class="font-serif text-2xl tracking-[0.1em] text-parchment">WILD STEMS <span class="italic font-normal text-brass">by</span> B</p>
             <p class="text-[11px] uppercase tracking-[0.26em] text-parchment/45 mt-1">Luxury Floral Atelier &bull; Dallas, TX</p>
@@ -810,23 +817,36 @@
 
   <script>
     /* =========================================================================
-       1. BRAND MONOGRAM SVG FALLBACK
+       1. BRAND LOGO INTEGRATION (./logo.jpg -> ./Wild Stems By B - Logo.jpeg -> SVG)
        ========================================================================= */
     const WILD_STEMS_LOGO_SVG = `
-      <svg viewBox="0 0 240 240" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wild Stems by B Monogram">
+      <svg viewBox="0 0 240 240" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wild Stems Flower Shop Logo">
         <rect width="240" height="240" fill="#000000"/>
-        <rect x="14" y="14" width="212" height="212" fill="none" stroke="#C4A36E" stroke-opacity="0.35" stroke-width="1.5"/>
-        <text x="120" y="132" text-anchor="middle" fill="#F5F0E6" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="78" letter-spacing="4">WS</text>
-        <path d="M56 156 Q120 148 184 166" stroke="#C4A36E" stroke-width="1.6" fill="none"/>
-        <text x="120" y="192" text-anchor="middle" fill="#C4A36E" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" letter-spacing="5">DALLAS</text>
+        <text x="120" y="118" text-anchor="middle" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="44" letter-spacing="1">Wild Stems</text>
+        <path d="M58 130 Q120 124 182 146" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <circle cx="186" cy="148" r="4" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+        <text x="110" y="148" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" letter-spacing="3">FLOWER SHOP</text>
       </svg>
     `;
 
-    window.__WILD_STEMS_LOGO_SVG = WILD_STEMS_LOGO_SVG;
-
     function renderBrandLogos() {
       document.querySelectorAll('.brand-logo-slot').forEach(slot => {
-        slot.innerHTML = `<img src="./logo-wildstems.png" alt="Wild Stems by B Logo" class="w-full h-full object-contain bg-black" onerror="this.parentElement.innerHTML = window.__WILD_STEMS_LOGO_SVG" />`;
+        slot.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = './logo.jpg';
+        img.alt = 'Wild Stems Flower Shop Logo';
+        img.className = 'w-full h-full object-contain bg-black';
+
+        img.addEventListener('error', () => {
+          if (!img.dataset.triedLegacy) {
+            img.dataset.triedLegacy = 'true';
+            img.src = './Wild Stems By B - Logo.jpeg';
+          } else {
+            slot.innerHTML = WILD_STEMS_LOGO_SVG;
+          }
+        });
+
+        slot.appendChild(img);
       });
     }
 
@@ -988,7 +1008,7 @@
     ];
 
     /* =========================================================================
-       3. ARCHED HERO CAROUSEL ENGINE (4.5s CADENCE + FALLBACKS)
+       3. ARCHED HERO CAROUSEL ENGINE (4.5s CADENCE + ZERO-BUG FALLBACKS)
        ========================================================================= */
     let activeHeroIndex = 0;
     let heroPausedByHover = false;
@@ -1027,7 +1047,7 @@
         const img = document.createElement('img');
         img.src = slide.src;
         img.alt = `${slide.title}, Wild Stems by B`;
-        img.className = 'w-full h-full object-cover';
+        img.className = 'w-full h-full object-cover relative z-10';
         if (idx === 0) {
           img.setAttribute('fetchpriority', 'high');
         } else {
@@ -1035,7 +1055,7 @@
         }
 
         const fallbackEl = document.createElement('div');
-        fallbackEl.className = 'hidden w-full h-full flex flex-col items-center justify-center p-8 text-center bg-atelier';
+        fallbackEl.className = 'hidden absolute inset-0 w-full h-full flex flex-col items-center justify-center p-8 text-center bg-atelier z-20';
         fallbackEl.innerHTML = `
           <svg class="w-16 h-20 text-brass/30 mb-4" viewBox="0 0 100 120" fill="none" stroke="currentColor" stroke-width="1.2">
             <path d="M50 108 C49 80, 44 54, 34 26" stroke-linecap="round" />
@@ -1155,15 +1175,15 @@
                   data-fallback="${item.fullUrl}"
                   alt="${item.title}, Wild Stems by B"
                   loading="lazy"
-                  class="gallery-thumb-img w-full h-full object-cover"
+                  class="gallery-thumb-img w-full h-full object-cover relative z-10"
                 />
-                <div class="absolute inset-0 bg-noir/0 group-hover:bg-noir/30 transition-colors duration-300 flex items-end justify-end p-4">
+                <div class="absolute inset-0 z-20 bg-noir/0 group-hover:bg-noir/30 transition-colors duration-300 flex items-end justify-end p-4">
                   <span class="opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 px-3.5 py-1.5 rounded-full bg-parchment/95 text-ink text-[10px] uppercase tracking-[0.2em] shadow-sm">
                     View Notes &rarr;
                   </span>
                 </div>
               </button>
-              <div class="gallery-fallback hidden absolute inset-0 w-full h-full flex flex-col items-center justify-center p-6 text-center bg-atelier text-parchment">
+              <div class="gallery-fallback hidden absolute inset-0 z-30 w-full h-full flex flex-col items-center justify-center p-6 text-center bg-atelier text-parchment">
                 <span class="text-[10px] uppercase tracking-[0.22em] text-brass mb-3">Plate ${numLabel}</span>
                 <p class="font-serif italic text-xl">${item.title}</p>
                 <p class="text-[11px] text-parchment/50 mt-1.5">Dallas Atelier Archive</p>
@@ -1273,6 +1293,16 @@
       if (e.key === 'ArrowLeft') stepLightbox(-1);
     });
 
+    // Touch Swipe for Lightbox
+    let lbTouchStartX = 0;
+    lightbox.addEventListener('touchstart', (e) => {
+      lbTouchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    lightbox.addEventListener('touchend', (e) => {
+      const deltaX = e.changedTouches[0].screenX - lbTouchStartX;
+      if (Math.abs(deltaX) > 45) stepLightbox(deltaX < 0 ? 1 : -1);
+    }, { passive: true });
+
     /* =========================================================================
        5. FOUNDER PORTRAIT AUTOMATIC FALLBACK CHAIN
        ========================================================================= */
@@ -1379,7 +1409,7 @@
           });
           if (res.ok) {
             document.getElementById('confirm-heading').textContent = 'Inquiry Sent';
-            document.getElementById('confirm-body').innerHTML = 'Thank you! Your inquiry has been delivered to <span class="font-medium text-ink">Wildstemsbyb@gmail.com</span>. Brittani reviews every note personally and will reply within 48 hours.';
+            document.getElementById('confirm-body').innerHTML = 'Thank you! Your inquiry has been delivered to <span class="font-medium text-ink">Wildstemsbyb@gmail.com</span>. Brittani reviews every inquiry personally and responds within 48 hours.';
             document.getElementById('mailto-confirm-link').classList.add('hidden');
           }
         } catch (err) {
